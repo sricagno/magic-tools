@@ -22,7 +22,7 @@
     "obsidian": "^1.14.4",
     "typescript": "^7.0.2",
     "vite": "^8.3.4",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "tesseract.js": "^7.0.0"
